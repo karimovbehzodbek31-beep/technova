@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA | Texnologiyalar do‘koni</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">TECH<span>NOVA</span></a>
+
+  <nav id="nav">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="theme">☾</button>
+    <button id="cartBtn">🛒 Savat (<span id="count">0</span>)</button>
+    <button id="menuBtn" class="menu">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">YANGI AVLOD TEXNOLOGIYALARI</p>
+    <h1>Kelajak texnologiyasi <span>shu yerdan boshlanadi.</span></h1>
+    <p>Kompyuterlar, noutbuklar va zamonaviy aksessuarlar — barchasi bir joyda.</p>
+    <a href="#products" class="btn">Mahsulotlarni ko‘rish ↗</a>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900" alt="Noutbuk">
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-title">
+    <p class="tag">BIZNING KATALOG</p>
+    <h2>Ommabop <span>mahsulotlar</span></h2>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-category="all">Barchasi</button>
+    <button class="filter" data-category="laptop">Noutbuklar</button>
+    <button class="filter" data-category="pc">Kompyuterlar</button>
+    <button class="filter" data-category="monitor">Monitorlar</button>
+    <button class="filter" data-category="accessory">Aksessuarlar</button>
+  </div>
+
+  <input type="search" id="search" placeholder="Mahsulot qidirish...">
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="about" id="about">
+  <p class="tag">NEGA TECHNOVA?</p>
+  <h2>Texnologiya tanlashning <span>qulay usuli</span></h2>
+  <div class="features">
+    <div class="feature">
+      <h3>✦ Keng tanlov</h3>
+      <p>Turli xil texnologik mahsulotlar.</p>
+    </div>
+    <div class="feature">
+      <h3>⚡ Tezkor xarid</h3>
+      <p>Qulay va sodda xarid jarayoni.</p>
+    </div>
+    <div class="feature">
+      <h3>◇ Zamonaviy dizayn</h3>
+      <p>Barcha qurilmalarga mos sayt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Biz bilan bog‘laning</h2>
+  <p>TECHNOVA — texnologiyalar olamidagi tanlovingiz.</p>
+  <a href="mailto:info@technova.uz" class="btn">Email yuborish ↗</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">TECH<span>NOVA</span></a>
+  <p>© 2026 TECHNOVA. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<div class="cart-overlay" id="overlay"></div>
+<aside class="cart" id="cart">
+  <div class="cart-header">
+    <h2>Savatingiz</h2>
+    <button id="closeCart">✕</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="cart-total">
+    <h3>Jami: <span id="total">0 so‘m</span></h3>
+    <button class="btn" id="checkout">Buyurtma berish</button>
+  </div>
+</aside>
+
+<script src="./app.js"></script>
+</body>
+</html>
